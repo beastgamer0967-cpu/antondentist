@@ -1,0 +1,2042 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>SmileCare Dental Clinic</title>
+
+<meta name="description"
+content="SmileCare Dental Clinic — modern dentistry, implants, braces, whitening and emergency dental care.">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    background:#f7fbff;
+    color:#102a43;
+    overflow-x:hidden;
+}
+
+:root{
+    --blue:#087ea4;
+    --dark:#062b3a;
+    --cyan:#13b8d4;
+    --light:#eefaff;
+    --white:#ffffff;
+    --gray:#667085;
+    --border:#dcecf2;
+    --shadow:0 15px 45px rgba(5,55,75,.10);
+}
+
+/* NAVBAR */
+
+header{
+    position:fixed;
+    top:0;
+    width:100%;
+    z-index:1000;
+    background:rgba(255,255,255,.94);
+    backdrop-filter:blur(15px);
+    border-bottom:1px solid rgba(0,0,0,.05);
+}
+
+.navbar{
+    max-width:1200px;
+    margin:auto;
+    height:78px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:0 25px;
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    font-size:23px;
+    font-weight:800;
+    color:var(--dark);
+}
+
+.logo-icon{
+    width:43px;
+    height:43px;
+    border-radius:14px;
+    background:linear-gradient(135deg,var(--blue),var(--cyan));
+    color:white;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:24px;
+}
+
+.nav-links{
+    display:flex;
+    list-style:none;
+    gap:28px;
+}
+
+.nav-links a{
+    text-decoration:none;
+    color:#29434d;
+    font-weight:600;
+    font-size:14px;
+}
+
+.nav-links a:hover{
+    color:var(--blue);
+}
+
+.nav-button{
+    background:var(--dark);
+    color:white;
+    border:0;
+    padding:13px 20px;
+    border-radius:30px;
+    cursor:pointer;
+    font-weight:bold;
+}
+
+.menu{
+    display:none;
+    font-size:28px;
+    cursor:pointer;
+}
+
+/* HERO */
+
+.hero{
+    min-height:100vh;
+    padding:145px 7% 70px;
+    display:flex;
+    align-items:center;
+    position:relative;
+    overflow:hidden;
+    background:
+        radial-gradient(circle at 90% 20%,#d8f8ff,transparent 30%),
+        linear-gradient(135deg,#ffffff,#f0fbff);
+}
+
+.hero-content{
+    max-width:650px;
+    position:relative;
+    z-index:2;
+}
+
+.badge{
+    display:inline-flex;
+    padding:9px 15px;
+    background:#e2f8fc;
+    color:var(--blue);
+    border-radius:30px;
+    font-size:13px;
+    font-weight:bold;
+    margin-bottom:22px;
+}
+
+.hero h1{
+    font-size:clamp(45px,6vw,76px);
+    line-height:1.02;
+    letter-spacing:-3px;
+    color:var(--dark);
+    margin-bottom:25px;
+}
+
+.hero h1 span{
+    color:var(--blue);
+}
+
+.hero p{
+    color:var(--gray);
+    font-size:18px;
+    line-height:1.7;
+    max-width:570px;
+    margin-bottom:32px;
+}
+
+.hero-buttons{
+    display:flex;
+    gap:14px;
+    flex-wrap:wrap;
+}
+
+.primary-btn,
+.secondary-btn{
+    padding:16px 24px;
+    border-radius:14px;
+    border:0;
+    cursor:pointer;
+    font-weight:bold;
+    font-size:15px;
+}
+
+.primary-btn{
+    background:var(--blue);
+    color:white;
+    box-shadow:0 12px 25px rgba(8,126,164,.25);
+}
+
+.secondary-btn{
+    background:white;
+    color:var(--dark);
+    border:1px solid var(--border);
+}
+
+.hero-card{
+    position:absolute;
+    right:6%;
+    width:430px;
+    height:520px;
+    border-radius:40px;
+    background:linear-gradient(145deg,#dff8ff,#ffffff);
+    box-shadow:var(--shadow);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+
+.tooth{
+    width:240px;
+    height:290px;
+    background:white;
+    border-radius:50% 50% 43% 43%;
+    box-shadow:0 30px 60px rgba(0,100,130,.18);
+    position:relative;
+}
+
+.tooth:before{
+    content:"";
+    position:absolute;
+    width:90px;
+    height:170px;
+    background:#f8fdff;
+    border-radius:50%;
+    left:75px;
+    top:65px;
+}
+
+.floating-card{
+    position:absolute;
+    background:white;
+    padding:16px 20px;
+    border-radius:18px;
+    box-shadow:var(--shadow);
+    font-weight:bold;
+}
+
+.card-one{
+    left:-40px;
+    top:100px;
+}
+
+.card-two{
+    right:-30px;
+    bottom:100px;
+}
+
+/* GENERAL */
+
+section{
+    padding:95px 7%;
+}
+
+.section-title{
+    text-align:center;
+    max-width:700px;
+    margin:0 auto 50px;
+}
+
+.section-title span{
+    color:var(--blue);
+    font-size:13px;
+    font-weight:bold;
+    text-transform:uppercase;
+    letter-spacing:2px;
+}
+
+.section-title h2{
+    margin-top:12px;
+    font-size:42px;
+    color:var(--dark);
+}
+
+.section-title p{
+    margin-top:15px;
+    color:var(--gray);
+    line-height:1.7;
+}
+
+/* STATS */
+
+.stats{
+    max-width:1100px;
+    margin:-40px auto 50px;
+    position:relative;
+    z-index:10;
+    background:white;
+    border-radius:25px;
+    padding:28px;
+    box-shadow:var(--shadow);
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    text-align:center;
+}
+
+.stat h3{
+    font-size:28px;
+    color:var(--blue);
+}
+
+.stat p{
+    font-size:13px;
+    color:var(--gray);
+    margin-top:5px;
+}
+
+/* SERVICES */
+
+.services{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:20px;
+    max-width:1200px;
+    margin:auto;
+}
+
+.service{
+    background:white;
+    padding:28px;
+    border-radius:22px;
+    border:1px solid var(--border);
+    transition:.3s;
+}
+
+.service:hover{
+    transform:translateY(-8px);
+    box-shadow:var(--shadow);
+}
+
+.service-icon{
+    width:55px;
+    height:55px;
+    background:#e9faff;
+    border-radius:16px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:26px;
+    margin-bottom:20px;
+}
+
+.service h3{
+    margin-bottom:10px;
+    color:var(--dark);
+}
+
+.service p{
+    color:var(--gray);
+    line-height:1.6;
+    font-size:14px;
+}
+
+/* ABOUT */
+
+.about{
+    background:white;
+}
+
+.about-grid{
+    max-width:1200px;
+    margin:auto;
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:70px;
+    align-items:center;
+}
+
+.about-image{
+    min-height:470px;
+    border-radius:35px;
+    background:
+        linear-gradient(rgba(4,54,70,.05),rgba(4,54,70,.05)),
+        linear-gradient(135deg,#d8f8ff,#f8fdff);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    position:relative;
+}
+
+.big-tooth{
+    font-size:210px;
+    filter:drop-shadow(0 25px 20px rgba(0,100,130,.15));
+}
+
+.about-content h2{
+    font-size:44px;
+    color:var(--dark);
+    margin:15px 0;
+}
+
+.about-content p{
+    color:var(--gray);
+    line-height:1.8;
+    margin-bottom:25px;
+}
+
+.check{
+    display:flex;
+    gap:12px;
+    margin:15px 0;
+    font-weight:600;
+}
+
+.check span{
+    color:var(--blue);
+}
+
+/* DOCTORS */
+
+.doctors{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:25px;
+    max-width:1100px;
+    margin:auto;
+}
+
+.doctor{
+    background:white;
+    border-radius:25px;
+    overflow:hidden;
+    box-shadow:0 5px 25px rgba(0,0,0,.05);
+}
+
+.doctor-photo{
+    height:270px;
+    background:linear-gradient(135deg,#c9f3fa,#f8fdff);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:110px;
+}
+
+.doctor-info{
+    padding:25px;
+}
+
+.doctor-info h3{
+    color:var(--dark);
+}
+
+.doctor-info p{
+    color:var(--gray);
+    margin-top:7px;
+}
+
+/* REVIEWS */
+
+.reviews{
+    background:#effaff;
+}
+
+.review-grid{
+    max-width:1100px;
+    margin:auto;
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:20px;
+}
+
+.review{
+    background:white;
+    padding:28px;
+    border-radius:22px;
+}
+
+.stars{
+    color:#f6b800;
+    margin-bottom:15px;
+}
+
+.review p{
+    color:#52616b;
+    line-height:1.7;
+}
+
+.patient{
+    margin-top:20px;
+    font-weight:bold;
+}
+
+/* CTA */
+
+.cta{
+    margin:80px auto;
+    max-width:1100px;
+    border-radius:35px;
+    padding:60px;
+    background:linear-gradient(135deg,var(--dark),var(--blue));
+    color:white;
+    text-align:center;
+}
+
+.cta h2{
+    font-size:45px;
+    margin-bottom:15px;
+}
+
+.cta p{
+    opacity:.85;
+    margin-bottom:25px;
+}
+
+/* FAQ */
+
+.faq{
+    max-width:850px;
+    margin:auto;
+}
+
+.faq-item{
+    background:white;
+    margin-bottom:12px;
+    border-radius:15px;
+    overflow:hidden;
+    border:1px solid var(--border);
+}
+
+.faq-question{
+    padding:20px;
+    cursor:pointer;
+    display:flex;
+    justify-content:space-between;
+    font-weight:bold;
+}
+
+.faq-answer{
+    display:none;
+    padding:0 20px 20px;
+    color:var(--gray);
+    line-height:1.6;
+}
+
+.faq-item.active .faq-answer{
+    display:block;
+}
+
+/* CONTACT */
+
+.contact{
+    background:white;
+}
+
+.contact-grid{
+    max-width:1100px;
+    margin:auto;
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:30px;
+}
+
+.contact-card{
+    padding:35px;
+    border-radius:25px;
+    background:#f5fcff;
+}
+
+.contact-card h3{
+    margin-bottom:20px;
+}
+
+.contact-line{
+    margin:18px 0;
+    color:#52616b;
+}
+
+/* FOOTER */
+
+footer{
+    background:#052936;
+    color:white;
+    padding:55px 7% 25px;
+}
+
+.footer-grid{
+    max-width:1200px;
+    margin:auto;
+    display:grid;
+    grid-template-columns:2fr 1fr 1fr 1fr;
+    gap:40px;
+}
+
+footer h3{
+    margin-bottom:18px;
+}
+
+footer p,
+footer a{
+    color:#a9c1c8;
+    line-height:1.8;
+    text-decoration:none;
+    display:block;
+    font-size:14px;
+}
+
+.copyright{
+    border-top:1px solid rgba(255,255,255,.1);
+    margin-top:40px;
+    padding-top:20px;
+    text-align:center;
+    color:#8faab2;
+    font-size:13px;
+}
+
+/* FLOATING AI */
+
+.ai-button{
+    position:fixed;
+    right:25px;
+    bottom:90px;
+    width:65px;
+    height:65px;
+    border:0;
+    border-radius:50%;
+    background:linear-gradient(135deg,var(--blue),var(--cyan));
+    color:white;
+    font-size:27px;
+    cursor:pointer;
+    box-shadow:0 15px 30px rgba(0,130,170,.3);
+    z-index:999;
+}
+
+.ai-label{
+    position:fixed;
+    right:100px;
+    bottom:105px;
+    background:white;
+    padding:11px 16px;
+    border-radius:20px;
+    box-shadow:var(--shadow);
+    font-size:13px;
+    font-weight:bold;
+    z-index:999;
+}
+
+/* AI WINDOW */
+
+.ai-window{
+    position:fixed;
+    width:370px;
+    max-width:calc(100% - 30px);
+    height:520px;
+    right:25px;
+    bottom:165px;
+    background:white;
+    border-radius:25px;
+    box-shadow:0 25px 70px rgba(0,0,0,.2);
+    z-index:1001;
+    display:none;
+    overflow:hidden;
+}
+
+.ai-header{
+    padding:18px;
+    background:linear-gradient(135deg,var(--dark),var(--blue));
+    color:white;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.ai-header small{
+    opacity:.8;
+}
+
+.close-ai{
+    cursor:pointer;
+    font-size:22px;
+}
+
+.ai-messages{
+    height:365px;
+    padding:18px;
+    overflow-y:auto;
+    background:#f7fcfe;
+}
+
+.message{
+    padding:11px 14px;
+    border-radius:15px;
+    max-width:85%;
+    margin-bottom:12px;
+    font-size:14px;
+    line-height:1.5;
+}
+
+.bot{
+    background:white;
+    border:1px solid var(--border);
+}
+
+.user{
+    background:var(--blue);
+    color:white;
+    margin-left:auto;
+}
+
+.ai-input{
+    display:flex;
+    padding:12px;
+    border-top:1px solid var(--border);
+}
+
+.ai-input input{
+    flex:1;
+    border:0;
+    outline:0;
+    padding:12px;
+}
+
+.ai-input button{
+    border:0;
+    background:var(--blue);
+    color:white;
+    border-radius:12px;
+    width:45px;
+    cursor:pointer;
+}
+
+/* BOTTOM MOBILE BAR */
+
+.mobile-bar{
+    display:none;
+}
+
+/* MODAL */
+
+.modal{
+    position:fixed;
+    inset:0;
+    background:rgba(2,35,45,.65);
+    backdrop-filter:blur(5px);
+    display:none;
+    align-items:center;
+    justify-content:center;
+    z-index:2000;
+    padding:20px;
+}
+
+.modal-box{
+    background:white;
+    width:520px;
+    max-width:100%;
+    max-height:90vh;
+    overflow:auto;
+    border-radius:25px;
+    padding:30px;
+    position:relative;
+}
+
+.modal-box h2{
+    color:var(--dark);
+    margin-bottom:8px;
+}
+
+.close-modal{
+    position:absolute;
+    right:22px;
+    top:18px;
+    cursor:pointer;
+    font-size:25px;
+}
+
+.form-group{
+    margin-top:15px;
+}
+
+.form-group label{
+    display:block;
+    margin-bottom:7px;
+    font-size:13px;
+    font-weight:bold;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea{
+    width:100%;
+    padding:13px;
+    border:1px solid var(--border);
+    border-radius:12px;
+    outline:none;
+    font-family:inherit;
+}
+
+.form-group textarea{
+    min-height:100px;
+    resize:vertical;
+}
+
+.form-submit{
+    margin-top:20px;
+    width:100%;
+    padding:15px;
+    border:0;
+    border-radius:13px;
+    background:var(--blue);
+    color:white;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+/* MOBILE */
+
+@media(max-width:900px){
+
+    .nav-links,
+    .navbar .nav-button{
+        display:none;
+    }
+
+    .menu{
+        display:block;
+    }
+
+    .hero{
+        padding-top:130px;
+        min-height:auto;
+        padding-bottom:50px;
+    }
+
+    .hero-card{
+        display:none;
+    }
+
+    .hero h1{
+        letter-spacing:-2px;
+    }
+
+    .stats{
+        margin:20px;
+        grid-template-columns:repeat(2,1fr);
+        gap:25px;
+    }
+
+    .services{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .about-grid{
+        grid-template-columns:1fr;
+    }
+
+    .doctors,
+    .review-grid{
+        grid-template-columns:1fr;
+    }
+
+    .contact-grid{
+        grid-template-columns:1fr;
+    }
+
+    .footer-grid{
+        grid-template-columns:1fr 1fr;
+    }
+}
+
+@media(max-width:600px){
+
+    section{
+        padding:70px 20px;
+    }
+
+    .navbar{
+        padding:0 18px;
+    }
+
+    .hero{
+        padding-left:20px;
+        padding-right:20px;
+    }
+
+    .hero h1{
+        font-size:45px;
+    }
+
+    .hero p{
+        font-size:16px;
+    }
+
+    .hero-buttons{
+        flex-direction:column;
+    }
+
+    .primary-btn,
+    .secondary-btn{
+        width:100%;
+    }
+
+    .stats{
+        grid-template-columns:1fr 1fr;
+        margin:10px 15px 30px;
+        padding:20px 10px;
+    }
+
+    .stat h3{
+        font-size:22px;
+    }
+
+    .services{
+        grid-template-columns:1fr;
+    }
+
+    .section-title h2{
+        font-size:34px;
+    }
+
+    .about-content h2{
+        font-size:35px;
+    }
+
+    .about-image{
+        min-height:300px;
+    }
+
+    .big-tooth{
+        font-size:130px;
+    }
+
+    .cta{
+        padding:40px 20px;
+        margin:50px 0;
+    }
+
+    .cta h2{
+        font-size:32px;
+    }
+
+    .footer-grid{
+        grid-template-columns:1fr;
+    }
+
+    .ai-label{
+        display:none;
+    }
+
+    .ai-button{
+        right:18px;
+        bottom:78px;
+    }
+
+    .ai-window{
+        right:15px;
+        bottom:145px;
+        height:500px;
+    }
+
+    .mobile-bar{
+        display:flex;
+        position:fixed;
+        bottom:0;
+        left:0;
+        right:0;
+        height:62px;
+        background:white;
+        box-shadow:0 -5px 20px rgba(0,0,0,.12);
+        z-index:998;
+    }
+
+    .mobile-bar a{
+        flex:1;
+        text-align:center;
+        padding-top:10px;
+        text-decoration:none;
+        color:var(--dark);
+        font-size:11px;
+        font-weight:bold;
+    }
+
+    .mobile-bar span{
+        display:block;
+        font-size:21px;
+        margin-bottom:2px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+
+<header>
+<nav class="navbar">
+
+    <div class="logo">
+        <div class="logo-icon">🦷</div>
+        SmileCare
+    </div>
+
+    <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#services">Treatments</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#doctors">Doctors</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+
+    <button class="nav-button" onclick="openAppointment()">
+        Book Appointment
+    </button>
+
+    <div class="menu">☰</div>
+
+</nav>
+</header>
+
+
+<!-- HERO -->
+
+<section class="hero" id="home">
+
+    <div class="hero-content">
+
+        <div class="badge">
+            ✦ Modern Dentistry • Gentle Care
+        </div>
+
+        <h1>
+            Your smile deserves
+            <span>better care.</span>
+        </h1>
+
+        <p>
+            Experience comfortable, modern and personalized dental care
+            from a team that puts your health and confidence first.
+        </p>
+
+        <div class="hero-buttons">
+
+            <button class="primary-btn" onclick="openAppointment()">
+                📅 Book Appointment
+            </button>
+
+            <button class="secondary-btn" onclick="openAI()">
+                🤖 Ask Dental AI
+            </button>
+
+        </div>
+
+    </div>
+
+    <div class="hero-card">
+
+        <div class="tooth"></div>
+
+        <div class="floating-card card-one">
+            ⭐ 4.9 Patient Rating
+        </div>
+
+        <div class="floating-card card-two">
+            🛡️ Trusted Dental Care
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- STATS -->
+
+<div class="stats">
+
+    <div class="stat">
+        <h3>12K+</h3>
+        <p>Happy Patients</p>
+    </div>
+
+    <div class="stat">
+        <h3>15+</h3>
+        <p>Years Experience</p>
+    </div>
+
+    <div class="stat">
+        <h3>4.9★</h3>
+        <p>Patient Rating</p>
+    </div>
+
+    <div class="stat">
+        <h3>24/7</h3>
+        <p>Emergency Support</p>
+    </div>
+
+</div>
+
+
+<!-- SERVICES -->
+
+<section id="services">
+
+<div class="section-title">
+
+    <span>OUR TREATMENTS</span>
+
+    <h2>Complete dental care under one roof.</h2>
+
+    <p>
+        From routine cleaning to advanced restorative and cosmetic
+        dentistry, our team is here for every stage of your smile journey.
+    </p>
+
+</div>
+
+<div class="services">
+
+    <div class="service">
+        <div class="service-icon">🪥</div>
+        <h3>Dental Cleaning</h3>
+        <p>Professional cleaning to maintain healthy teeth and gums.</p>
+    </div>
+
+    <div class="service">
+        <div class="service-icon">🦷</div>
+        <h3>Root Canal</h3>
+        <p>Modern root canal treatment designed for comfort and recovery.</p>
+    </div>
+
+    <div class="service">
+        <div class="service-icon">✨</div>
+        <h3>Teeth Whitening</h3>
+        <p>Brighten your smile with professional whitening solutions.</p>
+    </div>
+
+    <div class="service">
+        <div class="service-icon">😁</div>
+        <h3>Clear Aligners</h3>
+        <p>A discreet way to gradually improve tooth alignment.</p>
+    </div>
+
+    <div class="service">
+        <div class="service-icon">🛡️</div>
+        <h3>Dental Implants</h3>
+        <p>Natural-looking tooth replacement with modern implant care.</p>
+    </div>
+
+    <div class="service">
+        <div class="service-icon">👑</div>
+        <h3>Crowns & Bridges</h3>
+        <p>Restore damaged or missing teeth with customized solutions.</p>
+    </div>
+
+    <div class="service">
+        <div class="service-icon">👶</div>
+        <h3>Kids Dentistry</h3>
+        <p>Friendly and gentle dental experiences for children.</p>
+    </div>
+
+    <div class="service">
+        <div class="service-icon">🚨</div>
+        <h3>Emergency Care</h3>
+        <p>Quick support for urgent dental problems and discomfort.</p>
+    </div>
+
+</div>
+
+</section>
+
+
+<!-- ABOUT -->
+
+<section class="about" id="about">
+
+<div class="about-grid">
+
+    <div class="about-image">
+        <div class="big-tooth">🦷</div>
+    </div>
+
+    <div class="about-content">
+
+        <span class="badge">ABOUT SMILECARE</span>
+
+        <h2>Modern technology. Human care.</h2>
+
+        <p>
+            SmileCare combines modern dental technology with a warm,
+            patient-first approach. Our goal is simple: make excellent
+            dental care comfortable, understandable and accessible.
+        </p>
+
+        <div class="check">
+            <span>✓</span>
+            Experienced dental professionals
+        </div>
+
+        <div class="check">
+            <span>✓</span>
+            Modern diagnostic technology
+        </div>
+
+        <div class="check">
+            <span>✓</span>
+            Comfortable treatment rooms
+        </div>
+
+        <div class="check">
+            <span>✓</span>
+            Personalized treatment plans
+        </div>
+
+        <button class="primary-btn" onclick="openAppointment()">
+            Start Your Smile Journey
+        </button>
+
+    </div>
+
+</div>
+
+</section>
+
+
+<!-- DOCTORS -->
+
+<section id="doctors">
+
+<div class="section-title">
+
+    <span>OUR DENTISTS</span>
+
+    <h2>Meet your dental care team.</h2>
+
+    <p>
+        Experienced professionals focused on safe, comfortable
+        and personalized treatment.
+    </p>
+
+</div>
+
+<div class="doctors">
+
+    <div class="doctor">
+
+        <div class="doctor-photo">👨‍⚕️</div>
+
+        <div class="doctor-info">
+            <h3>Dr. Arjun Mehta</h3>
+            <p>Senior Dentist • 15+ Years Experience</p>
+        </div>
+
+    </div>
+
+    <div class="doctor">
+
+        <div class="doctor-photo">👩‍⚕️</div>
+
+        <div class="doctor-info">
+            <h3>Dr. Ananya Sharma</h3>
+            <p>Cosmetic Dentist • Smile Specialist</p>
+        </div>
+
+    </div>
+
+    <div class="doctor">
+
+        <div class="doctor-photo">👨‍⚕️</div>
+
+        <div class="doctor-info">
+            <h3>Dr. Rohan Kapoor</h3>
+            <p>Implant Specialist • Restorative Dentistry</p>
+        </div>
+
+    </div>
+
+</div>
+
+</section>
+
+
+<!-- REVIEWS -->
+
+<section class="reviews" id="reviews">
+
+<div class="section-title">
+
+    <span>PATIENT STORIES</span>
+
+    <h2>Loved by our patients.</h2>
+
+</div>
+
+<div class="review-grid">
+
+    <div class="review">
+
+        <div class="stars">★★★★★</div>
+
+        <p>
+            “The entire experience was incredibly smooth.
+            The staff explained everything before my treatment.”
+        </p>
+
+        <div class="patient">— Priya S.</div>
+
+    </div>
+
+    <div class="review">
+
+        <div class="stars">★★★★★</div>
+
+        <p>
+            “Very clean clinic, friendly doctors and absolutely
+            no pressure. Highly recommended.”
+        </p>
+
+        <div class="patient">— Rahul K.</div>
+
+    </div>
+
+    <div class="review">
+
+        <div class="stars">★★★★★</div>
+
+        <p>
+            “My aligner treatment has been a great experience.
+            The team is always available when I have questions.”
+        </p>
+
+        <div class="patient">— Simran M.</div>
+
+    </div>
+
+</div>
+
+</section>
+
+
+<!-- CTA -->
+
+<div class="cta">
+
+    <h2>Ready for a healthier smile?</h2>
+
+    <p>
+        Schedule a consultation with our dental team today.
+    </p>
+
+    <button class="secondary-btn" onclick="openAppointment()">
+        Book Your Appointment
+    </button>
+
+</div>
+
+
+<!-- FAQ -->
+
+<section>
+
+<div class="section-title">
+
+    <span>FAQ</span>
+
+    <h2>Frequently asked questions.</h2>
+
+</div>
+
+<div class="faq">
+
+    <div class="faq-item">
+
+        <div class="faq-question">
+            How do I book an appointment?
+            <span>+</span>
+        </div>
+
+        <div class="faq-answer">
+            Click any “Book Appointment” button and submit your preferred
+            date, treatment and contact information.
+        </div>
+
+    </div>
+
+    <div class="faq-item">
+
+        <div class="faq-question">
+            Do you treat dental emergencies?
+            <span>+</span>
+        </div>
+
+        <div class="faq-answer">
+            Yes. Contact the clinic directly for urgent dental concerns.
+            If you have a serious medical emergency, seek emergency medical care.
+        </div>
+
+    </div>
+
+    <div class="faq-item">
+
+        <div class="faq-question">
+            Can the AI diagnose my dental problem?
+            <span>+</span>
+        </div>
+
+        <div class="faq-answer">
+            No. The AI assistant provides general information and helps
+            with clinic services and appointments. A dentist must evaluate
+            and diagnose dental conditions.
+        </div>
+
+    </div>
+
+    <div class="faq-item">
+
+        <div class="faq-question">
+            Can I submit a complaint?
+            <span>+</span>
+        </div>
+
+        <div class="faq-answer">
+            Yes. Use our Patient Care & Complaint form to send feedback
+            or report a concern to the clinic.
+        </div>
+
+    </div>
+
+</div>
+
+</section>
+
+
+<!-- CONTACT -->
+
+<section class="contact" id="contact">
+
+<div class="section-title">
+
+    <span>CONTACT</span>
+
+    <h2>We're here when you need us.</h2>
+
+</div>
+
+<div class="contact-grid">
+
+    <div class="contact-card">
+
+        <h3>📍 Visit Our Clinic</h3>
+
+        <div class="contact-line">
+            123 Wellness Avenue<br>
+            Your City, India
+        </div>
+
+        <div class="contact-line">
+            🕒 Monday – Saturday<br>
+            9:00 AM – 8:00 PM
+        </div>
+
+        <div class="contact-line">
+            🚨 Emergency support available
+        </div>
+
+    </div>
+
+    <div class="contact-card">
+
+        <h3>💬 Patient Care</h3>
+
+        <div class="contact-line">
+            📞 +91 98765 43210
+        </div>
+
+        <div class="contact-line">
+            ✉️ hello@smilecare.com
+        </div>
+
+        <button class="primary-btn" onclick="openComplaint()">
+            Submit Complaint / Feedback
+        </button>
+
+    </div>
+
+</div>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+<div class="footer-grid">
+
+    <div>
+        <div class="logo">
+            <div class="logo-icon">🦷</div>
+            SmileCare
+        </div>
+
+        <p>
+            Modern dental care built around your comfort,
+            confidence and long-term oral health.
+        </p>
+    </div>
+
+    <div>
+        <h3>Clinic</h3>
+        <a href="#about">About</a>
+        <a href="#doctors">Doctors</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#contact">Contact</a>
+    </div>
+
+    <div>
+        <h3>Treatments</h3>
+        <a href="#services">Cleaning</a>
+        <a href="#services">Implants</a>
+        <a href="#services">Root Canal</a>
+        <a href="#services">Aligners</a>
+    </div>
+
+    <div>
+        <h3>Patient Care</h3>
+        <a href="#" onclick="openAppointment()">Appointments</a>
+        <a href="#" onclick="openComplaint()">Complaints</a>
+        <a href="#" onclick="openAI()">Dental AI</a>
+    </div>
+
+</div>
+
+<div class="copyright">
+    © 2026 SmileCare Dental Clinic. All rights reserved.
+</div>
+
+</footer>
+
+
+<!-- AI BUTTON -->
+
+<div class="ai-label">
+    Ask our Dental AI 🤖
+</div>
+
+<button class="ai-button" onclick="openAI()">
+    🤖
+</button>
+
+
+<!-- AI WINDOW -->
+
+<div class="ai-window" id="aiWindow">
+
+    <div class="ai-header">
+
+        <div>
+            <strong>SmileCare AI</strong><br>
+            <small>Dental information assistant</small>
+        </div>
+
+        <div class="close-ai" onclick="closeAI()">×</div>
+
+    </div>
+
+    <div class="ai-messages" id="aiMessages">
+
+        <div class="message bot">
+            👋 Hi! I'm SmileCare's AI assistant.
+            <br><br>
+            I can help you with appointments, treatments,
+            clinic information and general dental questions.
+            <br><br>
+            I can't diagnose dental conditions.
+        </div>
+
+    </div>
+
+    <div class="ai-input">
+
+        <input
+            id="aiInput"
+            type="text"
+            placeholder="Ask something..."
+            onkeypress="if(event.key==='Enter') sendAI()"
+        >
+
+        <button onclick="sendAI()">➤</button>
+
+    </div>
+
+</div>
+
+
+<!-- MOBILE BAR -->
+
+<div class="mobile-bar">
+
+    <a href="#home">
+        <span>⌂</span>
+        Home
+    </a>
+
+    <a href="#services">
+        <span>🦷</span>
+        Treatments
+    </a>
+
+    <a href="#" onclick="openAppointment()">
+        <span>📅</span>
+        Book
+    </a>
+
+    <a href="#" onclick="openAI()">
+        <span>🤖</span>
+        AI
+    </a>
+
+    <a href="tel:+919876543210">
+        <span>📞</span>
+        Call
+    </a>
+
+</div>
+
+
+<!-- APPOINTMENT MODAL -->
+
+<div class="modal" id="appointmentModal">
+
+<div class="modal-box">
+
+    <div class="close-modal" onclick="closeAppointment()">×</div>
+
+    <h2>Book an Appointment</h2>
+
+    <p style="color:#667085;margin-top:5px;">
+        Tell us how we can help.
+    </p>
+
+    <form onsubmit="submitAppointment(event)">
+
+        <div class="form-group">
+            <label>Full Name</label>
+            <input id="patientName" required placeholder="Your name">
+        </div>
+
+        <div class="form-group">
+            <label>Phone Number</label>
+            <input required type="tel" placeholder="+91">
+        </div>
+
+        <div class="form-group">
+            <label>Email</label>
+            <input type="email" placeholder="you@example.com">
+        </div>
+
+        <div class="form-group">
+            <label>Treatment</label>
+
+            <select required>
+                <option value="">Select treatment</option>
+                <option>Dental Cleaning</option>
+                <option>Root Canal</option>
+                <option>Dental Implant</option>
+                <option>Teeth Whitening</option>
+                <option>Clear Aligners</option>
+                <option>Dental Crown</option>
+                <option>Kids Dentistry</option>
+                <option>Emergency Consultation</option>
+                <option>General Consultation</option>
+            </select>
+
+        </div>
+
+        <div class="form-group">
+
+            <label>Preferred Date</label>
+
+            <input
+                type="date"
+                required
+            >
+
+        </div>
+
+        <div class="form-group">
+
+            <label>Preferred Time</label>
+
+            <select required>
+
+                <option value="">Select time</option>
+                <option>09:00 AM</option>
+                <option>10:00 AM</option>
+                <option>11:00 AM</option>
+                <option>12:00 PM</option>
+                <option>02:00 PM</option>
+                <option>03:00 PM</option>
+                <option>04:00 PM</option>
+                <option>05:00 PM</option>
+                <option>06:00 PM</option>
+                <option>07:00 PM</option>
+
+            </select>
+
+        </div>
+
+        <button class="form-submit">
+            Confirm Appointment Request
+        </button>
+
+    </form>
+
+</div>
+
+</div>
+
+
+<!-- COMPLAINT MODAL -->
+
+<div class="modal" id="complaintModal">
+
+<div class="modal-box">
+
+    <div class="close-modal" onclick="closeComplaint()">×</div>
+
+    <h2>Patient Care & Complaint</h2>
+
+    <p style="color:#667085;margin-top:5px;">
+        Your feedback helps us improve.
+    </p>
+
+    <form onsubmit="submitComplaint(event)">
+
+        <div class="form-group">
+            <label>Name</label>
+            <input required placeholder="Your name">
+        </div>
+
+        <div class="form-group">
+            <label>Phone / Email</label>
+            <input required placeholder="How can we contact you?">
+        </div>
+
+        <div class="form-group">
+            <label>Complaint Category</label>
+
+            <select required>
+
+                <option value="">Choose category</option>
+                <option>Appointment Issue</option>
+                <option>Staff Experience</option>
+                <option>Treatment Experience</option>
+                <option>Billing</option>
+                <option>Waiting Time</option>
+                <option>Other</option>
+
+            </select>
+
+        </div>
+
+        <div class="form-group">
+
+            <label>Describe your concern</label>
+
+            <textarea
+                required
+                placeholder="Please explain your concern..."
+            ></textarea>
+
+        </div>
+
+        <div class="form-group">
+
+            <label>
+                Upload supporting file
+            </label>
+
+            <input type="file">
+
+        </div>
+
+        <button class="form-submit">
+            Submit Complaint
+        </button>
+
+    </form>
+
+</div>
+
+</div>
+
+
+<script>
+
+/* APPOINTMENT */
+
+function openAppointment(){
+    document.getElementById("appointmentModal").style.display="flex";
+}
+
+function closeAppointment(){
+    document.getElementById("appointmentModal").style.display="none";
+}
+
+function submitAppointment(event){
+
+    event.preventDefault();
+
+    const name =
+        document.getElementById("patientName").value;
+
+    alert(
+        "Appointment request received, " +
+        name +
+        "! The clinic will contact you to confirm the appointment."
+    );
+
+    event.target.reset();
+
+    closeAppointment();
+}
+
+
+/* COMPLAINT */
+
+function openComplaint(){
+    document.getElementById("complaintModal").style.display="flex";
+}
+
+function closeComplaint(){
+    document.getElementById("complaintModal").style.display="none";
+}
+
+function submitComplaint(event){
+
+    event.preventDefault();
+
+    const reference =
+        "SC-" +
+        Math.floor(10000 + Math.random() * 90000);
+
+    alert(
+        "Thank you. Your complaint has been submitted.\n\nReference: "
+        + reference
+    );
+
+    event.target.reset();
+
+    closeComplaint();
+}
+
+
+/* AI */
+
+function openAI(){
+
+    document.getElementById("aiWindow").style.display="block";
+
+}
+
+function closeAI(){
+
+    document.getElementById("aiWindow").style.display="none";
+
+}
+
+function addMessage(text,type){
+
+    const box =
+        document.getElementById("aiMessages");
+
+    const msg =
+        document.createElement("div");
+
+    msg.className =
+        "message " + type;
+
+    msg.innerHTML =
+        text;
+
+    box.appendChild(msg);
+
+    box.scrollTop =
+        box.scrollHeight;
+}
+
+function sendAI(){
+
+    const input =
+        document.getElementById("aiInput");
+
+    const text =
+        input.value.trim();
+
+    if(!text) return;
+
+    addMessage(text,"user");
+
+    input.value="";
+
+    setTimeout(function(){
+
+        let response =
+            "I can help with general information about SmileCare, treatments, appointments and clinic services. For diagnosis or treatment decisions, please speak with a dentist.";
+
+        const lower =
+            text.toLowerCase();
+
+        if(
+            lower.includes("appointment") ||
+            lower.includes("book")
+        ){
+
+            response =
+                "Absolutely! I can help you book an appointment. Click the “Book Appointment” button and choose your treatment, preferred date and time.";
+
+        }
+
+        else if(
+            lower.includes("root canal")
+        ){
+
+            response =
+                "A root canal is a dental procedure used to treat a tooth when the inner pulp is affected. A dentist needs to examine you to determine whether it is appropriate for your situation.";
+
+        }
+
+        else if(
+            lower.includes("cleaning")
+        ){
+
+            response =
+                "Professional dental cleaning helps remove plaque and tartar that regular brushing may not remove. Your dentist can recommend how often you need it.";
+
+        }
+
+        else if(
+            lower.includes("implant")
+        ){
+
+            response =
+                "Dental implants are used to replace missing teeth. Suitability depends on factors such as your oral health and bone condition, so a dentist consultation is required.";
+
+        }
+
+        else if(
+            lower.includes("emergency") ||
+            lower.includes("pain")
+        ){
+
+            response =
+                "If you're experiencing severe dental pain, swelling, bleeding, trauma or difficulty breathing/swallowing, please contact the clinic promptly or seek appropriate emergency medical care. I can't diagnose the cause of pain.";
+
+        }
+
+        else if(
+            lower.includes("price") ||
+            lower.includes("cost")
+        ){
+
+            response =
+                "Treatment costs depend on the procedure and your individual needs. Please contact SmileCare for current pricing and a consultation.";
+
+        }
+
+        else if(
+            lower.includes("hours") ||
+            lower.includes("open")
+        ){
+
+            response =
+                "SmileCare is open Monday–Saturday, 9:00 AM–8:00 PM in this demo website.";
+
+        }
+
+        addMessage(response,"bot");
+
+    },700);
+}
+
+
+/* FAQ */
+
+document.querySelectorAll(".faq-question")
+.forEach(function(question){
+
+    question.addEventListener("click",function(){
+
+        this.parentElement.classList.toggle("active");
+
+    });
+
+});
+
+
+/* CLOSE MODAL WHEN CLICKING OUTSIDE */
+
+window.addEventListener("click",function(event){
+
+    const appointment =
+        document.getElementById("appointmentModal");
+
+    const complaint =
+        document.getElementById("complaintModal");
+
+    if(event.target === appointment){
+
+        closeAppointment();
+
+    }
+
+    if(event.target === complaint){
+
+        closeComplaint();
+
+    }
+
+});
+
+
+/* MOBILE MENU */
+
+document.querySelector(".menu")
+.addEventListener("click",function(){
+
+    const nav =
+        document.querySelector(".nav-links");
+
+    if(nav.style.display === "flex"){
+
+        nav.style.display="none";
+
+    }else{
+
+        nav.style.display="flex";
+        nav.style.position="absolute";
+        nav.style.top="78px";
+        nav.style.left="0";
+        nav.style.right="0";
+        nav.style.background="white";
+        nav.style.flexDirection="column";
+        nav.style.padding="25px";
+        nav.style.boxShadow="0 10px 20px rgba(0,0,0,.08)";
+
+    }
+
+});
+
+</script>
+
+</body>
+</html>
